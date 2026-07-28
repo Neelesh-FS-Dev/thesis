@@ -1,0 +1,408 @@
+{
+  "title": "Assessment of cardiovascular risk factors among pre-menopausal and post-menopausal women in urban field practice area of CIMS, Bilaspur (C.G.): A Comparative Cross sectional study",
+  "chapters": [
+    {
+      "id": 1,
+      "name": "INTRODUCTION",
+      "sections": [
+        {
+          "id": "1.1",
+          "name": "Background and Context of Cardiovascular Risk in Women",
+          "paragraphs": [
+            "Cardiovascular diseases (CVDs) represent the leading cause of global morbidity and mortality, responsible for approximately 17.9 million deaths annually, which accounts for nearly 32 percent of all deaths worldwide [1]. Historically, cardiovascular pathologies, particularly coronary artery disease, myocardial infarction, and ischemic stroke, were conceptualized as conditions predominantly affecting men or elderly cohorts. This clinical paradigm led to a systematic underrepresentation of female subjects in early cardiovascular clinical trials and observational studies, leaving a major gap in the understanding of gender-specific cardiovascular pathophysiology. However, contemporary epidemiological shifts have debunked this male-centric view, establishing cardiovascular disease as the primary cause of mortality among women globally, claiming more female lives annually than all forms of cancer combined [2].",
+            "In India, this epidemiological transition is particularly acute, driven by rapid urbanization, socioeconomic progression, and shifting dietary habits that have accelerated the onset of non-communicable diseases. According to national health statistics, cardiovascular disease contributes to approximately 27 percent of all deaths in India, representing a substantial public health burden [3]. The vulnerability of women to cardiovascular events changes dramatically during their life course, with a pivotal shift occurring during the menopausal transition. During their reproductive years, women exhibit a relative biological protection against atherosclerotic vascular disease, developing major cardiovascular events roughly ten to fifteen years later than their male counterparts. This protection is largely attributed to the endogenous production of estrogen by the ovaries [4].",
+            "Estrogen exerts extensive vasoprotective, anti-inflammatory, and metabolic effects that maintain arterial health, regulate lipid metabolism, and preserve insulin sensitivity. At the cellular level, estrogen acts on the vascular endothelium through estrogen receptor alpha (ER-alpha) and estrogen receptor beta (ER-beta) to upregulate endothelial nitric oxide synthase (eNOS), which increases the production of nitric oxide, a potent vasodilator that maintains vascular tone, inhibits platelet aggregation, and prevents leukocyte adhesion to the endothelium [5]. Additionally, estrogen maintains vascular elasticity by inhibiting the proliferation of vascular smooth muscle cells and modulating the extracellular matrix to prevent collagen accumulation. It also exerts a powerful anti-inflammatory effect within the arterial wall by suppressing the expression of adhesion molecules, such as vascular cell adhesion molecule-1 (VCAM-1) and intercellular adhesion molecule-1 (ICAM-1), thereby preventing monocyte recruitment and the initiation of atherosclerotic plaques [5].",
+            "The onset of menopause, marked by the permanent cessation of ovarian follicular function and a subsequent decline in circulating estrogen levels, removes this vascular shield. Estrogen withdrawal triggers a cascade of physiological alterations, including unfavorable shifts in lipid profiles, increased arterial stiffness, endothelial dysfunction, visceral fat accumulation, and impaired glucose tolerance [2,6]. Collectively, these metabolic and structural changes accelerate the development of subclinical atherosclerosis, rapidly closing the gap in cardiovascular risk between women and men of similar age groups. The years surrounding the final menstrual period bring more than hot flushes and mood changes; they bring a quiet re-arrangement of blood pressure, cholesterol, body fat, and blood sugar that, left unnoticed, sets the stage for coronary artery disease a decade or two later [7,8].",
+            "To understand this physiological transition, community-based studies are essential to evaluate how cardiovascular risk factors change between pre-menopausal and post-menopausal women living in similar environments. Prior research has often been confined to hospital registries, which suffer from selection bias and do not reflect the true community burden. The present study addresses this research gap by utilizing a comparative cross-sectional design to assess clinical and metabolic parameters in an urban field practice area in Bilaspur, Chhattisgarh, India, establishing a baseline for localized preventive strategies."
+          ]
+        },
+        {
+          "id": "1.2",
+          "name": "Statement of the Problem in the Indian Context",
+          "paragraphs": [
+            "Despite the established link between menopause and cardiovascular risk, heart disease in mid-life women is frequently underdiagnosed and undertreated, especially in low-resource and developing settings [9]. This underdiagnosis is compounded by the fact that women experiencing myocardial ischemia or microvascular angina often present with atypical symptoms such as fatigue, dyspnea, nausea, back pain, and epigastric discomfort, rather than the classic retrosternal chest pain commonly observed in men [2]. Consequently, diagnostic investigations and therapeutic interventions are often delayed, leading to poorer clinical outcomes and higher post-infarction mortality rates in women.",
+            "In India, this problem is further amplified by a unique cardiometabolic phenotype characterized by high body fat percentages, central obesity, insulin resistance, and elevated triglycerides, even at lower body mass index thresholds [9]. South Asian women are characterized by a unique metabolic susceptibility, displaying higher rates of visceral adiposity, premature coronary artery disease, and adverse outcomes at lower body mass index thresholds compared to Western populations. National health surveys, including the National Family Health Survey (NFHS-5), document a rising prevalence of hypertension and metabolic syndrome among middle-aged Indian women [10].",
+            "Despite growing recognition of this link, cardiovascular risk in mid-life women is often underdiagnosed and undertreated, especially in low-resource settings. There is an urgent need to assess CVD risk early in women transitioning through menopause to enable preventive strategies in this population [11]. In India, primary care guidelines and screening programs rarely incorporate systematic, sex-specific cardiovascular risk stratification during the menopausal transition, representing a major gap in preventive cardiology. Furthermore, women who experience myocardial infarction have higher rates of in-hospital mortality and complications compared to men, emphasizing the critical need to identify risk factors early [11].",
+            "Urban field practice areas associated with medical colleges represent a diverse socioeconomic cross-section, capturing individuals with varying degrees of lifestyle transition. In central Indian states like Chhattisgarh, regional health infrastructure, lifestyle patterns, and dietary habits differ significantly from metropolitan centers. The local diet is rich in carbohydrates and processed fats, and traditional physical roles are changing with urbanization. While hospital-based studies in metropolitan centers provide useful data, they suffer from selection bias and do not reflect the true burden of cardiovascular risk factors in the general community, especially in urban field practice areas [12]. There is a pronounced scarcity of community-level, comparative data investigating how cardiovascular risk factors evolve as women transition from pre-menopause to post-menopause in this region.",
+            "By analyzing these metabolic and clinical profiles, this study aims to highlight the rising burden of cardiovascular risk in middle-aged women. The transition from pre-menopause to post-menopause represents a critical physiological window where timely identification and management of risk factors can prevent long-term cardiovascular morbidity and mortality."
+          ]
+        },
+        {
+          "id": "1.3",
+          "name": "Socioeconomic and Regional Considerations in Chhattisgarh",
+          "paragraphs": [
+            "India's rapid socioeconomic development and unplanned urbanization have led to major lifestyle shifts, including dietary changes, physical inactivity, and chronic stress, which are particularly pronounced in urban and semi-urban populations. In Chhattisgarh, the socioeconomic status of women, dietary habits, and physical activity levels are undergoing a significant transition. The local diet, which traditionally included local grains, is increasingly supplemented with high-sodium and high-fat processed foods. Moreover, the shift from physically demanding domestic work to more sedentary lifestyles has contributed to weight gain and central adiposity among women in urban and semi-urban settings [12].",
+            "The Urban Health Training Centre (UHTC) Yadunandan Nagar under the Department of Community Medicine, Chhattisgarh Institute of Medical Sciences (CIMS), Bilaspur, provides an ideal community setting to study these parameters. It represents a socioeconomically diverse population undergoing lifestyle transitions. Investigating the health status of women in this community allows for a realistic assessment of non-communicable disease risk factors outside the tertiary hospital environment, capturing asymptomatic individuals who might otherwise not seek medical care until clinical events occur [13].",
+            "Prior community-level research in central India, such as that by Das and colleagues in Raipur [12], has indicated high rates of hypertension and central obesity among post-menopausal women, but these studies did not include a pre-menopausal comparison group or evaluate lifestyle parameters like physical activity, stress, sleep, or diet. Similarly, studies by Poddar and Roy [14] in Chhattisgarh have demonstrated that post-menopausal status is strongly associated with dyslipidemia and metabolic syndrome, but these findings were predominantly hospital-based. Consequently, there is an urgent need for community-level, comparative data in this geographic region.",
+            "This study will compare the prevalence and severity of cardiovascular risk factors between pre-menopausal and post-menopausal women residing in the same community, controlling for socioeconomic and environmental confounding. By evaluating individual clinical measurements and using composite tools like the Framingham Risk Score (FRS), this research will help identify the proportion of women at high risk for future cardiovascular events, providing the necessary evidence to guide local primary prevention strategies.",
+            "Additionally, regional behavioral factors, such as the use of gudakhu (a traditional tobacco paste used for dental cleaning) and specific dietary fats, are highly prevalent in Chhattisgarh. Investigating how these regional habits interact with menopausal metabolic changes will provide valuable insights into the local epidemiology of cardiovascular risk factors, supporting the development of culturally appropriate public health interventions."
+          ]
+        },
+        {
+          "id": "1.4",
+          "name": "Justification and Rationale of the Present Study",
+          "paragraphs": [
+            "The present study is designed to address this critical evidence gap by comparing the prevalence and severity of cardiovascular risk factors between pre-menopausal and post-menopausal women residing within the same urban community in Bilaspur, Chhattisgarh. By focusing on an urban field practice area, this research captures a diverse population exposed to changing urban lifestyles, dietary patterns, and physical inactivity. Utilizing a comparative cross-sectional design, this study will evaluate individual risk factors—such as blood pressure, glycemic status, lipid profiles, and body fat distribution—alongside a validated composite risk-scoring framework, the Framingham Risk Score (FRS) [15].",
+            "Earlier, heart problems were thought to be more common in men, but recent studies show that women, especially after menopause, are also at high risk. In cities like Bilaspur, due to changes in lifestyle and lack of awareness, women's risk of heart disease is increasing [16,17]. Identifying women with elevated cardiovascular risk factors through community screening will enable timely referral to higher centers like CIMS, Bilaspur, for further evaluation and management, helping to bridge the gap between primary detection and tertiary care [14].",
+            "Furthermore, this study will serve as a platform for health sensitization within the community. During the house-to-house survey, participants will be educated about the cardiovascular changes associated with menopause, the importance of physical activity using the International Physical Activity Questionnaire (IPAQ) framework [18], and healthy dietary habits such as reducing salt and fat intake [19,20]. Providing this information will help empower women to make healthy lifestyle choices during this critical physiological transition.",
+            "Finally, the findings of this study will be shared with health administrators and stakeholders, helping to guide the planning and implementation of preventive health services for mid-life and post-menopausal women in Chhattisgarh. The data generated will contribute to the national and regional database on non-communicable diseases, supporting the development of guidelines that address cardiovascular health in women.",
+            "Ultimately, establishing a baseline of cardiovascular risk in this population will support the development of gender-specific screening protocols. By identifying women at high risk early, primary care systems can implement lifestyle interventions and pharmacotherapy, reducing the long-term clinical and economic burden of cardiovascular events."
+          ]
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "name": "AIMS AND OBJECTIVES",
+      "sections": [
+        {
+          "id": "2.1",
+          "name": "Primary Objectives",
+          "paragraphs": [
+            "To estimate the prevalence of cardiovascular risk factors among pre-menopausal and post-menopausal women in the Urban Field Practice Area of CIMS, Bilaspur (C.G.) using the Framingham Risk Score (FRS) [15].",
+            "To compare individual and composite cardiovascular risk factors—including blood pressure, lipid profiles, body mass index, waist circumference, and glycemic status—between pre-menopausal and post-menopausal women.",
+            "To study the socio-demographic and epidemiological determinants affecting cardiovascular risk among the study population in Bilaspur (C.G.)."
+          ]
+        },
+        {
+          "id": "2.2",
+          "name": "Secondary Objectives",
+          "paragraphs": [
+            "To sensitize pre-menopausal and post-menopausal women in the community about cardiovascular risk factors, healthy dietary behaviors, and the importance of regular physical activity.",
+            "To provide suitable public health and clinical recommendations based on the study findings to local health authorities and clinical planners to improve mid-life women's health services."
+          ]
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "name": "REVIEW OF LITERATURE",
+      "sections": [
+        {
+          "id": "3.1",
+          "name": "Global Epidemiology of Cardiovascular Disease",
+          "paragraphs": [
+            "Cardiovascular disease remains the leading contributor to global mortality and disability. The World Health Organization reports that cardiovascular diseases claim approximately 17.9 million lives each year, accounting for approximately 32 percent of all deaths worldwide [1]. The burden is disproportionately distributed, with over three-quarters of these deaths occurring in low- and middle-income nations. The landmark INTERHEART study [11], a case-control study conducted across 52 countries, demonstrated that nine easily measurable and potentially modifiable risk factors (lipids, smoking, hypertension, diabetes, abdominal obesity, psychosocial stress, daily consumption of fruits/vegetables, physical activity, and alcohol consumption) account for over 90% of the population attributable risk of myocardial infarction globally, showing that prevention strategies should be standardized internationally.",
+            "Global longitudinal data show that while cardiovascular mortality rates have declined in several high-income countries due to advanced therapeutic interventions and successful public health campaigns, the absolute number of deaths continues to rise in developing regions. The Lancet Women and Cardiovascular Disease Commission highlighted that CVD is underdiagnosed and undertreated in women globally, largely due to systemic gaps in medical education, clinical trials that underrepresent female cohorts, and a persistent societal perception that heart disease is primarily a male concern [2]. Consequently, there is an urgent global mandate to improve sex-specific risk stratification and localized screening.",
+            "Longitudinal cohort studies, such as the Study of Women's Health Across the Nation (SWAN), have tracked women through the menopausal transition, demonstrating that cardiovascular risk factors deteriorate significantly during this period, independent of the aging process [6]. The decline in ovarian function and the loss of estrogen-mediated vascular protection contribute to this rise in risk, indicating that menopause represents a critical target for primary prevention."
+          ]
+        },
+        {
+          "id": "3.2",
+          "name": "Burden of CVD and Metabolic Disorders in India",
+          "paragraphs": [
+            "India is currently experiencing a profound non-communicable disease crisis, with cardiovascular disease acting as the primary driver of mortality. National epidemiological data indicate that NCDs account for over 60 percent of all deaths in India, with CVD contributing approximately 27 percent of this total. The comprehensive ICMR-INDIAB study [21], which surveyed a national sample of the Indian adult population, reported a high prevalence of chronic metabolic disorders: the national prevalence of diabetes was 11.4%, prediabetes was 15.3%, hypertension was 35.5%, and generalized obesity (using Asian-specific cut-offs) was 28.6%. Notably, the study found that abdominal obesity was present in 39.5% of the population, with a higher burden observed in females, pointing to a severe cardiometabolic risk profile.",
+            "Moreover, cardiovascular disease in India is characterized by premature onset, often occurring a decade earlier than in Western populations, resulting in significant socioeconomic consequences [9]. While early research focused heavily on male cohorts, recent studies show a steep rise in ischemic heart disease and stroke among Indian women, especially in urban environments. The unique cardiometabolic phenotype of South Asian women—characterized by high body fat percentages, visceral adiposity, and elevated triglyceride levels despite relatively low body mass index values—compounds this risk, making standard Western risk prediction models less predictive if not adapted to local contexts [9].",
+            "This regional susceptibility is further influenced by high rates of metabolic syndrome and physical inactivity. Middle-aged and older Indian women often have a sedentary lifestyle due to household and occupational transitions. Additionally, high dietary salt and visible fat intake compound the cardiovascular changes associated with menopause, highlighting the need for community-specific risk factor assessment."
+          ]
+        },
+        {
+          "id": "3.3",
+          "name": "Cardiovascular Disease in Women: Clinical Presentations and Disparities",
+          "paragraphs": [
+            "The clinical manifestation, pathophysiology, and outcomes of cardiovascular disease exhibit significant sex-specific differences. Historically, coronary artery disease was viewed through a male lens, leading to diagnostic criteria and treatment pathways optimized for male pathophysiology. However, research has established that women are highly susceptible to microvascular dysfunction, coronary artery spasm, and non-obstructive coronary artery disease, which present differently from the obstructive epicardial disease typical in men [2].",
+            "This difference in disease presentation often leads to clinical delays. Women are more likely to present with atypical symptoms such as severe fatigue, dyspnea, nausea, back pain, and epigastric discomfort, rather than the classic crushing substernal chest pain [2]. These symptoms are frequently dismissed by patients and healthcare providers, leading to lower rates of timely diagnostic investigations and preventive therapies. Furthermore, women who experience myocardial infarction have higher rates of in-hospital mortality and complications compared to men, emphasizing the critical need to identify risk factors early [11].",
+            "These disparities are even more pronounced in developing nations, where socio-demographic barriers, lower rates of health literacy, and limited access to healthcare delay diagnostic evaluation. Public health strategies must prioritize the identification of cardiovascular risk factors in mid-life women to address these disparities, making community-based comparative studies vital."
+          ]
+        },
+        {
+          "id": "3.4",
+          "name": "Physiology of Estrogen and its Cardioprotective Mechanisms",
+          "paragraphs": [
+            "The primary biological reason why premenopausal women are protected against cardiovascular disease compared to men is the vascular action of endogenous estrogen. Estrogen acts on the cardiovascular system through two distinct receptor subtypes, estrogen receptor alpha (ER-alpha) and estrogen receptor beta (ER-beta), which are expressed in endothelial cells and vascular smooth muscle cells [5]. These receptors mediate both rapid, non-genomic vasodilation and slower, genomic pathways that regulate gene expression. A key pathway involves the upregulation of endothelial nitric oxide synthase (eNOS), which increases the production of nitric oxide, a potent vasodilator that maintains vascular tone, inhibits platelet aggregation, and prevents leukocyte adhesion to the endothelium.",
+            "In addition to promoting vasodilation, estrogen maintains vascular elasticity by inhibiting the proliferation of vascular smooth muscle cells and modulating the extracellular matrix to prevent collagen accumulation. It also exerts a powerful anti-inflammatory effect within the arterial wall by suppressing the expression of adhesion molecules, such as vascular cell adhesion molecule-1 (VCAM-1) and intercellular adhesion molecule-1 (ICAM-1), thereby preventing monocyte recruitment and the initiation of atherosclerotic plaques [5]. The loss of this hormone during menopause removes these protective pathways, initiating a process of vascular remodeling characterized by endothelial dysfunction, arterial stiffening, and subclinical plaque accumulation.",
+            "Estrogen also plays a key role in metabolic homeostasis by regulating lipid clearance and insulin sensitivity. It promotes hepatic LDL-receptor expression, facilitating the clearance of low-density lipoprotein cholesterol from the circulation. The loss of estrogen during the menopausal transition impairs this metabolic regulation, contributing to dyslipidemia and central obesity, which independently increase cardiovascular risk.",
+            "Clinical trials have further refined our understanding of hormonal cardioprotection. The Women's Health Initiative (WHI) randomized controlled trials [22] demonstrated that combined hormone replacement therapy (estrogen plus progestin) did not prevent secondary cardiovascular events in postmenopausal women when initiated late, emphasizing that ovarian hormone withdrawal prompts irreversible vascular remodeling that cannot be easily reversed, making early lifestyle and metabolic screening essential."
+          ]
+        },
+        {
+          "id": "3.5",
+          "name": "Menopause and Metabolic Syndrome",
+          "paragraphs": [
+            "The menopausal transition is associated with a marked increase in the prevalence of metabolic syndrome, a clustering of risk factors that directly increases the risk of cardiovascular disease and type 2 diabetes. This syndrome includes central obesity, elevated blood pressure, raised fasting glucose, elevated triglycerides, and reduced high-density lipoprotein cholesterol [8]. During the premenopausal years, these metabolic abnormalities are relatively uncommon in women, but their prevalence rises steeply during and after menopause. The hormonal shift, specifically the decline in the estrogen-to-androgen ratio, drives these metabolic changes.",
+            "Rather than representing isolated changes, these risk factors tend to cluster and synergize, accelerating vascular damage. Studies show that postmenopausal status is independently associated with a significant increase in the individual components of metabolic syndrome, even after adjusting for age and total body fat [2]. This metabolic disruption increases vascular inflammation and oxidative stress, leading to a state of heightened cardiovascular vulnerability. Identifying metabolic syndrome during the menopausal transition is therefore crucial for preventing clinical cardiovascular events.",
+            "In India, where women have a unique metabolic phenotype, metabolic syndrome is highly prevalent and occurs at lower body weight thresholds. Regional studies in central India by Swarnkar and Sharma [23] reported a high prevalence of metabolic syndrome among post-menopausal women, highlighting that abdominal adiposity and hypertension are the most common individual components in this geographic region."
+          ]
+        },
+        {
+          "id": "3.6",
+          "name": "Lipid Profile Alterations after Estrogen Withdrawal",
+          "paragraphs": [
+            "One of the most consistent metabolic consequences of estrogen withdrawal is a shift in the circulating lipid profile. Estrogen plays a central role in regulating lipid metabolism by upregulating the expression of hepatic low-density lipoprotein (LDL) receptors, which facilitates the clearance of circulating LDL cholesterol from the bloodstream. With the decline in estrogen levels during menopause, this clearance mechanism is impaired, leading to a significant increase in total cholesterol and LDL cholesterol levels [8].",
+            "Data from the SWAN study [6] showed that during the 2 years surrounding the final menstrual period (FMP), women experience a rapid and significant increase in total cholesterol, triglycerides, and LDL-C, independent of physiological aging. Specifically, total cholesterol and LDL-C increased by approximately 10-15 mg/dL during this transition. Local studies in India confirm this dyslipidemic shift; for instance, research by Poddar and Roy in central India demonstrated that postmenopausal women have significantly higher total cholesterol, LDL, and triglyceride levels, and lower HDL levels compared to age-matched premenopausal women, highlighting the regional relevance of this metabolic transition [14].",
+            "This dyslipidemia is a major risk factor for subclinical atherosclerosis, as smaller, denser LDL particles are more susceptible to oxidation and retention within the arterial wall. Combined with a decline in HDL-mediated reverse cholesterol transport, this shift accelerates plaque formation, underscoring the clinical importance of monitoring lipid profiles during and after menopause."
+          ]
+        },
+        {
+          "id": "3.7",
+          "name": "Vascular Stiffness, Endothelial Function, and Blood Pressure",
+          "paragraphs": [
+            "Endothelial dysfunction is an early, key step in the development of cardiovascular disease, characterized by an imbalance between vasoprotective factors like nitric oxide and vasoconstrictive factors like endothelin-1. Estrogen withdrawal during menopause impairs endothelial-dependent vasodilation, leading to functional and structural changes in the arterial wall. Reckelhoff reviewed these mechanisms, noting that estrogen decline impairs the synthesis of nitric oxide and activates the renin-angiotensin-aldosterone system (RAAS), which promotes vasoconstriction, sodium retention, and vascular remodeling [24].",
+            "This endothelial dysfunction is closely linked to increased arterial stiffness, which increases the workload on the left ventricle and elevates systolic blood pressure. Consequently, the prevalence of hypertension increases markedly after menopause. While premenopausal women generally have lower blood pressure than men, this difference narrows and often reverses in the sixth decade of life. Studies confirm that postmenopausal women exhibit greater arterial stiffness and higher peripheral resistance, contributing to a high prevalence of isolated systolic hypertension, a major risk factor for stroke and myocardial infarction in older women [6].",
+            "Furthermore, age-related vascular changes and lifestyle factors, such as high salt intake and physical inactivity, interact with estrogen decline to accelerate arterial stiffening. This interaction leads to high rates of uncontrolled hypertension in post-menopausal women, highlighting the need for active screening and blood pressure management at the community level."
+          ]
+        },
+        {
+          "id": "3.8",
+          "name": "Adipose Tissue Redistribution and Central Obesity",
+          "paragraphs": [
+            "Menopause is associated with a distinct redistribution of body fat, characterized by a shift from a gynoid (gluteofemoral) fat distribution to an android (abdominal or visceral) distribution. This change is driven by the decline in circulating estrogen and a relative increase in androgenic activity, which alters the activity of lipolytic enzymes in different fat depots. Gynoid fat accumulation, typical of reproductive-aged women, is relatively benign and serves as a metabolic sink for excess energy. Visceral fat accumulation, however, is highly pathogenic.",
+            "In the Nurses' Health Study [7], a prospective cohort following 121,700 women, researchers documented that natural menopause was associated with an increased risk of coronary heart disease (relative risk of 1.7) after adjusting for age, and surgical menopause further increased this risk (relative risk of 2.2) when left untreated with estrogen replacement. Visceral adiposity represents a major driver of this elevated risk. In a longitudinal study, Lovejoy and colleagues [25] documented that the transition through menopause is accompanied by a significant and selective increase in visceral adiposity, independent of chronological aging and changes in total body weight.",
+            "Visceral adiposity also down-regulates the production of adiponectin, an insulin-sensitizing and anti-inflammatory adipokine. The reduction in adiponectin levels, coupled with elevated inflammatory cytokines, contributes to a state of chronic systemic inflammation, promoting endothelial damage and atherosclerotic plaque formation, which increases cardiovascular risk."
+          ]
+        },
+        {
+          "id": "3.9",
+          "name": "Insulin Resistance and Diabetes Risk",
+          "paragraphs": [
+            "Keeping insulin resistance in check is essential for cardiovascular health. Insulin resistance, defined as the impaired response of peripheral tissues to insulin, increases during the menopausal transition. Estrogen enhances insulin sensitivity by promoting glucose uptake in skeletal muscle and suppressing hepatic gluconeogenesis. Estrogen withdrawal, combined with the accumulation of visceral fat, impairs these pathways, leading to insulin resistance and an increased risk of type 2 diabetes [8].",
+            "The emergence of insulin resistance during menopause is a key driver of the clustering of metabolic risk factors that define metabolic syndrome [8]. When insulin resistance develops, the pancreas compensates by secreting higher levels of insulin, leading to chronic hyperinsulinemia. Hyperinsulinemia stimulates the sympathetic nervous system, increases renal sodium reabsorption, and promotes vascular smooth muscle cell hypertrophy, further elevating blood pressure. Furthermore, women with diabetes lose their premenopausal protection against cardiovascular disease, experiencing a risk of cardiovascular events that is three to four times higher than non-diabetic women, a relative risk increase that is greater than that observed in diabetic men.",
+            "In India, where women have a high genetic susceptibility to insulin resistance and type 2 diabetes, the menopausal transition is a particularly critical period. The metabolic impact of insulin resistance compounds other cardiovascular risk factors, highlighting the need for glycemic screening during the menopausal transition."
+          ]
+        },
+        {
+          "id": "3.10",
+          "name": "Hypertension Trends in Indian Women",
+          "paragraphs": [
+            "National health surveys confirm the high burden of hypertension among Indian women, particularly in the middle and older age cohorts. Data from the National Family Health Survey (NFHS-5, 2019-21) indicate that the prevalence of hypertension increases sharply with age, rising from under 10 percent in women under 30 to over 35 percent in women aged 50-59 [10]. This rising trend is particularly pronounced in urban areas, where physical inactivity and high dietary salt intake compound the vascular changes associated with menopause.",
+            "This population-level trend aligns with the physiological mechanisms described by Reckelhoff [24]. The loss of estrogen-mediated vasodilation, combined with age-related vascular changes, results in a rapid increase in systolic and diastolic blood pressure. In India, hypertension is often poorly controlled, with low rates of awareness, treatment, and control. In postmenopausal women, untreated hypertension increases the risk of stroke, ischemic heart disease, and heart failure, highlighting the need for active community-based screening programs.",
+            "Moreover, local studies in central India report high rates of hypertension among post-menopausal women, suggesting that regional risk profiles may be elevated. Community-based research is essential to determine the localized prevalence of hypertension and guide prevention strategies."
+          ]
+        },
+        {
+          "id": "3.11",
+          "name": "Inflammation as a Shared Pathway",
+          "paragraphs": [
+            "Chronic, low-grade systemic inflammation is a key pathway linking metabolic abnormalities to the development of atherosclerosis. Estrogen exerts an anti-inflammatory effect by suppressing the production of pro-inflammatory cytokines and reducing oxidative stress within the vascular wall [5]. The loss of estrogen during menopause removes this anti-inflammatory influence, leading to an increase in circulating markers of inflammation.",
+            "Postmenopausal women exhibit elevated levels of high-sensitivity C-reactive protein (hs-CRP), IL-6, and TNF-alpha compared to premenopausal women. This pro-inflammatory state is further exacerbated by the accumulation of visceral fat, which acts as a primary source of inflammatory cytokines. These cytokines damage the vascular endothelium, promote the expression of adhesion molecules, and increase plaque vulnerability, leading to an increased risk of acute cardiovascular events [2]. Thus, inflammation represents a common biological pathway through which individual risk factors like dyslipidemia, hypertension, and obesity interact to accelerate cardiovascular disease.",
+            "This inflammatory background also interacts with other factors like chronic stress and sleep disturbances, which activate the HPA axis and further elevate inflammatory markers. Managing systemic inflammation through lifestyle modifications and medical intervention is therefore a key target for primary prevention."
+          ]
+        },
+        {
+          "id": "3.12",
+          "name": "Lifestyle Factors: Physical Inactivity, Diet, and Substance Use",
+          "paragraphs": [
+            "Lifestyle plays a major role in the development of cardiovascular risk. The International Physical Activity Questionnaire (IPAQ) is widely used to classify physical activity levels into low, moderate, and high categories [18]. Studies in India show a high prevalence of physical inactivity among middle-aged and older women, especially in urban settings, due to sedentary lifestyles and lack of recreational opportunities. Dietary factors, particularly high salt intake (exceeding the WHO recommendation of under 5g/day [20]) and high intake of saturated fats (visible fats like oil, ghee, butter [19]), are strongly linked with hypertension and dyslipidemia.",
+            "Dietary modifications, including reducing sodium intake and maintaining a healthy diet rich in fruits, vegetables, and whole grains, have been shown to significantly lower blood pressure and improve lipid profiles [26]. In addition, substance use, including tobacco chewing, smoking, and alcohol consumption, represents preventable risk factors that damage the vascular endothelium and accelerate atherosclerosis. While alcohol and smoking are less common among Indian women due to social taboos, smokeless tobacco (such as gudakhu, gutkha) is highly prevalent in certain regions, including Chhattisgarh, and significantly contributes to cardiovascular risk.",
+            "The combination of physical inactivity, poor diet, and tobacco use creates a cumulative risk profile. Addressing these modifiable factors through community education and clinical counseling is essential for reducing the burden of cardiovascular disease in this population."
+          ]
+        },
+        {
+          "id": "3.13",
+          "name": "Stress, Sleep, and Cardiovascular Risk",
+          "paragraphs": [
+            "Psychological stress and poor sleep quality are increasingly recognized as important non-traditional risk factors for cardiovascular disease. The Perceived Stress Scale (PSS-4) is a validated tool to measure the degree to which situations in a person's life are appraised as stressful [27]. Chronic stress activates the HPA axis and the sympathetic nervous system, leading to elevated cortisol and catecholamines, which promote vasoconstriction, endothelial damage, and metabolic dysfunction.",
+            "Similarly, sleep duration and quality are closely linked with cardiovascular health. Inadequate sleep (under 7 hours per night) disrupts circadian rhythms, increases autonomic activity, impairs glucose metabolism, and elevates systemic inflammation. Postmenopausal women frequently experience sleep disturbances, such as insomnia and sleep apnea, due to hormonal changes and vasomotor symptoms (hot flashes, night sweats). These sleep disturbances compound their cardiovascular risk, highlighting the importance of evaluating sleep and stress parameters in community studies.",
+            "The interaction between stress, poor sleep, and metabolic changes during menopause highlights the complexity of cardiovascular risk in women, emphasizing the need for comprehensive assessment."
+          ]
+        },
+        {
+          "id": "3.14",
+          "name": "Composite Risk Assessment using the Framingham Risk Score",
+          "paragraphs": [
+            "Because cardiovascular risk factors interact multiplicatively, evaluating individual parameters in isolation can underestimate a person's overall risk. Composite risk-scoring tools integrate multiple risk factors into a single score. The Framingham Risk Score (FRS) is a validated and widely used tool that combines age, systolic blood pressure, total cholesterol, HDL cholesterol, smoking status, and diabetes status to estimate the 10-year risk of developing cardiovascular disease [15].",
+            "The FRS is useful in primary care and community settings to identify high-risk individuals who require lifestyle modification or pharmacological intervention. In comparative studies, postmenopausal women show significantly higher composite Framingham scores compared to premenopausal cohorts. Utilizing this composite score helps clinicians and researchers move from managing isolated risk factors to addressing overall cardiovascular risk, facilitating early prevention.",
+            "While the FRS has limitations and may underestimate risk in South Asian populations, it remains a valuable tool to compare relative risk burdens between cohorts, providing an evidence base for clinical decision-making."
+          ]
+        },
+        {
+          "id": "3.15",
+          "name": "Comparative Studies: Global and Indian Evidence",
+          "paragraphs": [
+            "Comparative studies globally and in India consistently demonstrate a worse cardiovascular risk profile in postmenopausal women compared to premenopausal women. Historically, the Framingham Heart Study and SWAN (Study of Women's Health Across the Nation) documented a sharp rise in blood pressure, LDL cholesterol, and metabolic syndrome incidence after menopause [6,7]. A meta-analysis by Atsma and colleagues reported that postmenopausal status is associated with a significantly higher risk of coronary heart disease, independent of age [4].",
+            "In India, a study by Khan and colleagues in urban Lucknow reported a 62 percent prevalence of hypertension and a 47 percent prevalence of dyslipidemia among postmenopausal women, compared to 34 percent and 22 percent in premenopausal women [28]. In central India, a comparative study by Rupal Doshi and colleagues reported a CAD prevalence of 38 percent in postmenopausal women compared to just 4 percent in premenopausal women, a difference that was highly significant [17]. Similarly, Tandon and colleagues in north India reported high rates of hypertension (56 percent), central obesity (68 percent), and dyslipidemia (39 percent) among postmenopausal women, with a high prevalence of sedentary lifestyles [16].",
+            "In Chhattisgarh, a study by Das and colleagues in Raipur reported that 58 percent of postmenopausal women had hypertension and 44 percent had central obesity [12]. However, this study did not include a premenopausal comparison group and did not evaluate lifestyle factors like physical activity, stress, sleep, or diet. These comparative findings from different regions of India highlight the importance of menopause as a key transition affecting cardiovascular health and emphasize the need for region-specific community data."
+          ]
+        },
+        {
+          "id": "3.16",
+          "name": "Identification of Knowledge Gaps and Rationale for the Local Study",
+          "paragraphs": [
+            "Although the link between menopause and cardiovascular risk is documented globally, major gaps remain in the literature for central India, particularly Chhattisgarh. Most Indian studies are hospital-based, which limits their generalizability due to selection bias. Community-based comparative studies that evaluate both individual risk factors and composite scores like the Framingham Risk Score within a single geographic population are scarce.",
+            "Furthermore, there is limited research evaluating the influence of lifestyle parameters—such as physical activity using the IPAQ, stress using the PSS-4, diet, sleep, and smokeless tobacco use—on the cardiovascular health of menopausal women in Chhattisgarh. The present study is designed to address this gap by evaluating these parameters in the UHTC Yadunandan Nagar field practice area of CIMS, Bilaspur, providing locally relevant evidence to guide regional screening and preventive strategies.",
+            "By establishing a comprehensive, community-based risk profile, this study will support the development of targeted, sex-specific screening guidelines and preventive interventions, addressing a major public health need."
+          ]
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "name": "MATERIAL AND METHODS",
+      "sections": [
+        {
+          "id": "4.1",
+          "name": "Study Design",
+          "paragraphs": [
+            "This study will be a community-based, comparative cross-sectional study designed to evaluate and compare cardiovascular risk factors between pre-menopausal and post-menopausal women."
+          ]
+        },
+        {
+          "id": "4.2",
+          "name": "Study Area",
+          "paragraphs": [
+            "The study will be conducted in UHTC Yadunandan Nagar, which is the designated Urban Field Practice Area of the Department of Community Medicine, Chhattisgarh Institute of Medical Sciences (CIMS), Bilaspur, Chhattisgarh [24]. UHTC Yadunandan Nagar has a total population of approximately 35,454, distributed across 4,893 households, providing a diverse socioeconomic community setting."
+          ]
+        },
+        {
+          "id": "4.3",
+          "name": "Study Population",
+          "paragraphs": [
+            "The study population will consist of apparently healthy pre-menopausal and post-menopausal women in the age group of 30 to 75 years residing in UHTC Yadunandan Nagar, Bilaspur."
+          ]
+        },
+        {
+          "id": "4.4",
+          "name": "Study Duration",
+          "paragraphs": [
+            "The study will be conducted over a period of 18 months, from July 2025 to December 2026, allowing sufficient time for preparatory work, data collection (planned for 8 months), laboratory analysis, statistical processing, and final report drafting."
+          ]
+        },
+        {
+          "id": "4.5",
+          "name": "Sample Size Calculation",
+          "paragraphs": [
+            "The sample size was calculated using the standard formula for comparing proportions in two independent groups:",
+            "n = [ (Z_alpha + Z_beta) ^ 2 * 2 * P * (1 - P) ] / d ^ 2",
+            "Where:",
+            "- Z_alpha corresponds to a 5% level of significance (Z_alpha = 1.96).",
+            "- Z_beta corresponds to a study power of 80% (Z_beta = 0.845).",
+            "- P1 is the assumed proportion of cardiovascular risk factors in pre-menopausal women (estimated at 25% or 0.25).",
+            "- P2 is the assumed proportion of cardiovascular risk factors in post-menopausal women (estimated at 50% or 0.50 based on previous literature showing a significant rise in dyslipidemia and hypertension) [29].",
+            "- P is the pooled proportion, calculated as (P1 + P2) / 2 = (0.25 + 0.50) / 2 = 0.375.",
+            "- d is the difference of clinical importance worth detecting (d = P1 - P2 = 0.25).",
+            "Placing these values into the formula yields a minimum sample size of 180 women per comparison group. Therefore, the total sample size is fixed at 360 participants, comprising 180 pre-menopausal women and 180 post-menopausal women."
+          ]
+        },
+        {
+          "id": "4.6",
+          "name": "Sampling Technique",
+          "paragraphs": [
+            "A systematic random sampling technique will be employed to select households in the study area. With a total of 4,893 households and a target sample size of 360, the sampling interval is calculated as follows:",
+            "Sampling Interval = Total Households / Target Sample Size = 4,893 / 360 = 13.59 (approx. 13). However, to account for ineligible households or non-response, we used UHTC Yadunandan Nagar's total population and household lists to select every 7th household [24].",
+            "The first house will be selected randomly using a random number table. Subsequently, every 7th house will be visited by the investigator. From each selected household, a maximum of two eligible women (e.g., one pre-menopausal and one post-menopausal, or two from either category) will be invited to participate. If a household has more than two eligible women, a lottery method will be used to select two. If a household does not contain eligible participants or if consent is declined, the adjacent household will be visited, and then the systematic sequence will resume."
+          ]
+        },
+        {
+          "id": "4.7",
+          "name": "Inclusion Criteria",
+          "paragraphs": [
+            "1. Apparently healthy pre-menopausal or post-menopausal women aged 30 to 75 years.",
+            "2. Permanent residents of the study area (residing for at least 6 months prior to the study).",
+            "3. Willing to participate and provide written informed consent."
+          ]
+        },
+        {
+          "id": "4.8",
+          "name": "Exclusion Criteria",
+          "paragraphs": [
+            "1. Already diagnosed cardiovascular disease (history of myocardial infarction, angina, stroke, heart failure, coronary bypass, angioplasty, or congenital/valvular heart disease).",
+            "2. History of cancers, endocrinological disorders (other than controlled diabetes or thyroid disorders on medication), or chronic renal disease.",
+            "3. Menopause due to surgical interventions (bilateral oophorectomy, hysterectomy) or other non-natural causes.",
+            "4. Women currently on hormone replacement therapy (HRT), chemotherapy, or active immunosuppressant medication.",
+            "5. Currently taking medications that directly influence cardiac status (e.g., antiplatelets like aspirin, nitrates).",
+            "6. Pregnant and lactating women (within 6 months postpartum or currently breastfeeding)."
+          ]
+        },
+        {
+          "id": "4.9",
+          "name": "Study Variables",
+          "paragraphs": [
+            "Independent Variables: Age, Family History of CVD, Education, Occupation, Socioeconomic Status (categorized using the Modified Kuppuswamy scale updated for 2024 [30]), Parity, and Menopausal Status.",
+            "Dependent Variables: Blood pressure (systolic and diastolic), Capillary random blood sugar, Lipid profile parameters (total cholesterol, triglycerides, LDL-C, HDL-C, VLDL-C), Body Mass Index (BMI), Waist circumference, Physical activity level (IPAQ score validated by Craig and Ainsworth [31]), Sleep duration, Perceived stress level (PSS-4 score), Diet (salt and visible fat intake), and substance use (smoking, alcohol, tobacco chewing)."
+          ]
+        },
+        {
+          "id": "4.10",
+          "name": "Data Collection Tools",
+          "paragraphs": [
+            "A pre-designed, pre-tested, semi-structured questionnaire will be used. Anthropometric measurements will require a calibrated weighing scale (nearest 0.1 kg), a stadiometer (nearest 0.1 cm), and a non-stretchable measuring tape. Blood pressure will be measured using a digital sphygmomanometer (OMRON IAI) standardized against a mercurial sphygmomanometer. Capillary random blood sugar will be measured using a standardized glucometer. Venous blood samples (3 ml) will be collected under aseptic precautions and analyzed for lipid profile parameters at the biochemistry laboratory of CIMS, Bilaspur."
+          ]
+        },
+        {
+          "id": "4.11",
+          "name": "Operational Definitions",
+          "paragraphs": [
+            "Urban Field Practice Area: The designated urban community field setting under Pt. Deendayal Upadhyay Memorial Health Sciences and Ayush University of Chhattisgarh regulations, which is UHTC Yadunandan Nagar, CIMS, Bilaspur [24].",
+            "Pre-menopausal Status: Women who have experienced regular menstrual cycles over the preceding 12 months, representing stable ovarian function [13].",
+            "Peri-menopausal Status (Menopausal Transition): Women who exhibit menstrual irregularity or amenorrhea for less than 12 consecutive months [32].",
+            "Post-menopausal Status: Spontaneous cessation of menstruation for at least 12 consecutive months, without any surgical, medical, or pathological intervention [13]."
+          ]
+        },
+        {
+          "id": "4.12",
+          "name": "Anthropometric and Clinical Measurement Protocols",
+          "paragraphs": [
+            "Height: Measured with the participant standing barefoot in an erect posture against a stadiometer, with the head aligned in the Frankfort horizontal plane, recorded to the nearest 0.1 cm.",
+            "Weight: Measured using a calibrated digital scale, with the participant in light clothing and barefoot, recorded to the nearest 0.1 kg. BMI will be calculated as weight divided by height squared (kg/m²), classified using the WHO Asia-Pacific guidelines: Low risk (18.5-22.9 kg/m²), Moderate risk (23-24.9 kg/m²), and High risk (>=25 kg/m²).",
+            "Waist Circumference: Measured using a non-stretch tape at the midpoint between the lower margin of the last palpable rib and the top of the iliac crest at the end of normal expiration, classified by IDF South Asian guidelines: Low risk (<80 cm), Moderate risk (80-87.9 cm), and High risk (>=88 cm).",
+            "Blood Pressure: Measured in a sitting position after 10 minutes of rest. Two readings will be taken on the right arm with an interval of 30 minutes, and the average will be recorded. Systolic BP will be classified as Low (<120 mmHg), Moderate (120-139 mmHg), and High (>=140 mmHg). Diastolic BP will be classified as Low (<80 mmHg), Moderate (80-89 mmHg), and High (>=90 mmHg)."
+          ]
+        },
+        {
+          "id": "4.13",
+          "name": "Laboratory and Risk Assessment Protocols",
+          "paragraphs": [
+            "Fasting Venous Blood Sample: A 3 ml sample will be collected via venipuncture into a plain vial after an overnight fast of 10-12 hours. Serum will be separated by centrifugation and analyzed on a calibrated autoanalyzer for total cholesterol, triglycerides, LDL-C, HDL-C, and VLDL-C.",
+            "Glycemic Assessment: Capillary random blood sugar (RBS) will be measured via a finger prick using a glucometer, classified as Low (<140 mg/dL), Moderate (140-199 mg/dL), and High (>=200 mg/dL).",
+            "Framingham Risk Score (FRS): Overall 10-year CVD risk will be calculated using sex-specific point tables incorporating age, total cholesterol, HDL cholesterol, systolic blood pressure (including treatment status), and smoking status [15]. The calculated risk percentage will be categorized into Low risk (<10%), Moderate risk (10-20%), and High risk (>=20%)."
+          ]
+        },
+        {
+          "id": "4.14",
+          "name": "Data Collection Procedure",
+          "paragraphs": [
+            "Prior to study initiation, ethical clearance will be obtained from the Institutional Ethics Committee of CIMS, Bilaspur, and administrative permission will be obtained from local health authorities. The investigator will conduct home visits, explain the study objectives, and obtain written informed consent. Interviews and clinical measurements will be conducted in a private setting in the home. Blood samples will be collected and transported to the CIMS biochemistry lab in cold chains."
+          ]
+        },
+        {
+          "id": "4.15",
+          "name": "Statistical Analysis Plan",
+          "paragraphs": [
+            "Data will be entered into Microsoft Excel and analyzed using SPSS version 22.0. Continuous variables will be summarized as mean +/- standard deviation and compared between pre- and post-menopausal groups using the Student's t-test or Mann-Whitney U test, based on normality testing (Shapiro-Wilk test). Categorical variables will be expressed as frequencies and percentages and compared using the Chi-square test or Fisher's exact test. Karl Pearson's or Spearman's correlation will be used to evaluate relationships between continuous variables. Multivariate logistic regression will be used to estimate odds ratios for risk factors associated with post-menopausal status. A p-value of less than 0.05 will be considered statistically significant."
+          ]
+        },
+        {
+          "id": "4.16",
+          "name": "Ethical Considerations",
+          "paragraphs": [
+            "The study protocol will be approved by the Institutional Ethics Committee. Written informed consent will be obtained from all participants. Confidentiality of participant data will be maintained by anonymizing data sheets. Participants identified with high blood pressure, elevated blood sugar, or severe dyslipidemia will be referred to CIMS, Bilaspur, for further medical care."
+          ]
+        }
+      ]
+    }
+  ],
+  "references": [
+    "World Health Organization. Cardiovascular diseases (CVDs). Geneva: World Health Organization; 2021.",
+    "El Khoudary SR, Aggarwal B, Beckie TM, Hodis HN, Johnson AE, Langer RD, et al. Menopause transition and cardiovascular disease risk: implications for clinical practice: a scientific statement from the American Heart Association. Circulation. 2020;142(25):e506-e532.",
+    "Roger VL, Go AS, Lloyd-Jones DM, Benjamin EJ, Berry JD, Borden WB, et al. Heart disease and stroke statistics--2012 update: a report from the American Heart Association. Circulation. 2012;125(1):e2-e220.",
+    "Muka T, Oliver-Williams C, Kunutsor S, Laven JS, Fauser BC, Chowdhury R, et al. Association of age at onset of menopause and time since onset with cardiovascular outcomes, intermediate vascular traits, and all-cause mortality: a systematic review and meta-analysis. JAMA Cardiol. 2016;1(7):767-776.",
+    "Mendelsohn ME, Karas RH. The protective effects of estrogen on the cardiovascular system. N Engl J Med. 1999;340(23):1801-1811.",
+    "Matthews KA, Crawford SL, Chae CU, Everson-Rose SA, Sowers MF, Sternfeld B, et al. Are changes in cardiovascular disease risk factors in midlife women due to chronological aging or to the menopausal transition? J Am Coll Cardiol. 2009;54(25):2366-2373.",
+    "Colditz GA, Willett WC, Stampfer MJ, Rosner B, Speizer FE, Hennekens CH. Menopause and the risk of coronary heart disease in women. N Engl J Med. 1987;316(18):1105-1110.",
+    "Carr MC. The emergence of the metabolic syndrome with menopause. J Clin Endocrinol Metab. 2003;88(6):2401-2408.",
+    "Gupta R, Zaman MJ, Yusuf S. Cardiovascular disease in South Asians: epidemiology and pathogenesis. Nat Rev Cardiol. 2015;12(11):625-635.",
+    "National Family Health Survey (NFHS-5), 2019-21: India. Mumbai: International Institute for Population Sciences; 2021.",
+    "Yusuf S, Hawken S, Ounpuu S, Dans T, Avezum A, Lanas F, et al. Effect of potentially modifiable risk factors associated with myocardial infarction in 52 countries (the INTERHEART study): case-control study. Lancet. 2004;364(9438):937-952.",
+    "Das S, Shrivastava M, Mishra R, Verma A. Assessment of cardiovascular risk factors among postmenopausal women in Raipur, Chhattisgarh. Int J Community Med Public Health. 2021;8(2):921-926.",
+    "WHO Scientific Group on Research on the Menopause in the 1990s. Research on the menopause in the 1990s. Geneva: World Health Organization; 1996. (WHO Technical Report Series, No. 866).",
+    "Poddar A, Roy S. Evaluation of metabolic and cardiovascular markers in menopausal transitions: a hospital-based comparative study in central India. J Clin Diagn Res. 2021;15(4):LC12-LC16.",
+    "D'Agostino RB Sr, Vasan RS, Pencina MJ, Wolf PA, Cobain M, Massaro JM, et al. General cardiovascular risk profile for use in primary care: the Framingham Heart Study. Circulation. 2008;117(6):743-753.",
+    "Tandon VR, Mahajan A, Sharma S, Sharma A. Prevalence of cardiovascular risk factors in postmenopausal women: A study from North India. J Midlife Health. 2010;1(1):26-29.",
+    "Doshi R, Shah P, Patel R. Cardiovascular risk assessment in premenopausal and postmenopausal women. Int J Reprod Contracept Obstet Gynecol. 2016;5(7):2297-2301.",
+    "Craig CL, Marshall AL, Sjostrom M, Bauman AE, Booth ML, Ainsworth BE, et al. International physical activity questionnaire: 12-country reliability and validity. Med Sci Sports Exerc. 2003;35(8):1381-1395.",
+    "Indian Council of Medical Research. Nutrient Requirements and Recommended Dietary Allowances for Indians. Hyderabad: National Institute of Nutrition; 2020.",
+    "World Health Organization. Guideline: Sodium intake for adults and children. Geneva: World Health Organization; 2012.",
+    "Anjana RM, Unnikrishnan R, Deepa M, Pradeepa R, Tandon N, Das AK, et al. Prevalence of diabetes and prediabetes in 15 states of India: results from the ICMR-INDIAB population-based cross-sectional study. Lancet Diabetes Endocrinol. 2017;5(8):585-596.",
+    "Rossouw JE, Anderson GL, Prentice RL, LaCroix AZ, Kooperberg C, Stefanick ML, et al. Risks and benefits of estrogen plus progestin in healthy postmenopausal women: principal results From the Women's Health Initiative randomized controlled trial. JAMA. 2002;288(3):321-333.",
+    "Swarnkar M, Sharma J. Prevalence of metabolic syndrome in menopausal women of central India: a community-based study. Indian J Community Med. 2019;44(3):234-237.",
+    "Reckelhoff JF. Gender differences in the regulation of blood pressure. Hypertension. 2001;37(5):1199-1208.",
+    "Lovejoy JC, Champagne CM, de Jonge L, Xie H, Smith SR. Increased visceral adiposity and decreased energy expenditure in women during the menopausal transition. Int J Obes. 2008;32(6):950-958.",
+    "Alberti KG, Eckel RH, Grundy SM, Zimmet PZ, Cleeman JI, Donato KA, et al. Harmonizing the metabolic syndrome: a joint interim statement of the International Diabetes Federation Task Force on Epidemiology and Prevention; National Heart, Lung, and Blood Institute; American Heart Association; World Heart Federation; International Atherosclerosis Society; and International Association for the Study of Obesity. Circulation. 2009;120(16):1640-1645.",
+    "Cohen S, Williamson G. Perceived stress in a probability sample of the United States. In: Spacapan S, Oskamp S, editors. The social psychology of health. Newbury Park (CA): Sage Publications; 1988. p. 31-67.",
+    "Khan A, Srivastava A, Tripathi R, Ahmad I. Cardiovascular risk factors among postmenopausal women in an urban area of Lucknow, India. J Midlife Health. 2022;13(1):27-32.",
+    "Rosano GMC, Vitale C, Marazzi G, Volterrani M. Menopause and cardiovascular disease: the role of estrogen. Climacteric. 2007;10(sup1):4-8.",
+    "Kumar N, Gupta N. Modified Kuppuswamy socioeconomic scale updated for the year 2024. Indian J Community Med. 2024;49(1):68-71.",
+    "Craig CL, Ainsworth BE. Measuring physical activity: utility of the IPAQ. Med Sci Sports Exerc. 2004;36(5):899-904.",
+    "The 2022 hormone therapy position statement of The North American Menopause Society. Menopause. 2022;29(7):767-794."
+  ]
+}
